@@ -1678,6 +1678,60 @@
       "ngay_nguon": null,
       "trang_thai": "chua_thu",
       "ngay_thu": null
+    },
+    {
+      "id": "cws-vi-xac-minh-2-buoc",
+      "trang": "Chrome Web Store",
+      "ten_mien": [
+        "chrome.google.com"
+      ],
+      "buoc": "Tải tiện ích lên",
+      "loi": "Bạn cần bật tính năng xác minh 2 bước trên tài khoản của bạn vì mục đích bảo mật",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tài khoản Google chưa bật xác minh 2 bước. File tiện ích không bị lỗi.",
+      "cach_sua": "Vào myaccount.google.com, mục Bảo mật, bật Xác minh 2 bước cho đúng tài khoản nhà phát triển, rồi tải file lên lại.",
+      "nguon": "https://github.com/Devil-2502/go-ket",
+      "loai_nguon": "nguoi_dung",
+      "ngay_nguon": "2026-12-24",
+      "trang_thai": "da_thu",
+      "ngay_thu": "2026-12-24"
+    },
+    {
+      "id": "cws-vi-thieu-email",
+      "trang": "Chrome Web Store",
+      "ten_mien": [
+        "chrome.google.com"
+      ],
+      "buoc": "Gửi tiện ích để xem xét",
+      "loi": "Bạn phải cung cấp email liên hệ rồi mới có thể phát hành các mặt hàng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chưa nhập email liên hệ của nhà phát hành.",
+      "cach_sua": "Ở trang nhà phát triển, mở Cài đặt, nhập email liên hệ rồi lưu. Sau đó xác minh email.",
+      "nguon": "https://github.com/Devil-2502/go-ket",
+      "loai_nguon": "nguoi_dung",
+      "ngay_nguon": "2026-12-24",
+      "trang_thai": "da_thu",
+      "ngay_thu": "2026-12-24"
+    },
+    {
+      "id": "cws-vi-chua-xac-minh-email",
+      "trang": "Chrome Web Store",
+      "ten_mien": [
+        "chrome.google.com"
+      ],
+      "buoc": "Gửi tiện ích để xem xét",
+      "loi": "Bạn phải xác minh email liên hệ của nhà phát hành rồi mới có thể xuất bản các mặt hàng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Email liên hệ của nhà phát hành chưa được xác minh.",
+      "cach_sua": "Ở trang nhà phát triển, mở Cài đặt, bắt đầu xác minh email, rồi bấm link trong thư Google gửi về.",
+      "nguon": "https://github.com/Devil-2502/go-ket",
+      "loai_nguon": "nguoi_dung",
+      "ngay_nguon": "2026-12-24",
+      "trang_thai": "da_thu",
+      "ngay_thu": "2026-12-24"
     }
   ]
 }
