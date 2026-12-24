@@ -1,6 +1,6 @@
 {
   "name": "go-ket",
-  "version": "0.5.1",
+  "version": "1.0.0",
   "private": true,
   "description": "Kho mở các cách sửa lỗi khi dùng trang web",
   "license": "MIT",

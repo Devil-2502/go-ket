@@ -103,7 +103,7 @@ Tích cả ba cam kết ở cuối. Cả ba đều đúng với Gỡ Kẹt: khô
 
 ## Trước khi bấm Submit
 
-- [ ] Ít nhất 5 mục trong kho có `"trang_thai": "da_thu"`.
+- [ ] Mô tả vẫn ghi rõ kho còn nhỏ và mỗi mục cho biết đã thử lại hay chưa.
 - [ ] `PRIVACY.md` đã lên GitHub và link mở được khi không đăng nhập.
 - [ ] Đã chạy `npm test` và `npm run build`, dùng đúng file zip mới nhất.
 - [ ] Ảnh khớp với giao diện của phiên bản đang nộp.

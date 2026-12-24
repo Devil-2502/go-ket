@@ -4,7 +4,7 @@ Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xe
 
 Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
 
-> **Bản thử nghiệm 0.5.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
+> **Bản 1.0.** Cài thủ công theo hướng dẫn bên dưới. Chưa có trên Chrome Web Store.
 
 ## Ví dụ
 
@@ -17,11 +17,11 @@ Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa
 
 Tất cả nằm trong [`data/loi.json`](data/loi.json), mỗi mục đều có link nguồn.
 
-Các mục hiện được tổng hợp từ trang hướng dẫn và **chưa được thử lại trên trang thật** (`"trang_thai": "chua_thu"`). Mục ghi `nghi_cu` có thể không còn đúng.
+Hầu hết các mục được tổng hợp từ nguồn có sẵn và **chưa được thử lại trên trang thật** (`"trang_thai": "chua_thu"`). Mục đã tự thử và sửa được ghi `da_thu` kèm ngày. Mục ghi `nghi_cu` có thể không còn đúng.
 
 Dự án này không thuộc và không đại diện cho cơ quan hay công ty nào có tên trong kho.
 
-## Cài thử
+## Cài đặt
 
 Cần Chrome 120 trở lên trên máy tính và Node.js 22 trở lên. Không phải cài thêm thư viện.
 
@@ -52,7 +52,9 @@ Lỗi mà bạn tự gặp quý hơn lỗi chép từ nơi khác. Kho không nh�
 - [x] Ô tự gõ để tìm, giao diện tiếng Anh
 - [x] Chỉ ra ô form đang sai
 - [x] Chia sẻ cách sửa qua GitHub
-- [ ] Phát hành 1.0
+- [x] Phát hành 1.0
+- [ ] Đăng Chrome Web Store
+- [ ] Thử lại thêm các mục trong kho trên trang thật
 
 Chi tiết: [bản thiết kế](docs/thiet-ke-1.0.md).
 

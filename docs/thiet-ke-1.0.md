@@ -205,7 +205,7 @@ JavaScript thuần, không thư viện khi chạy. Khi phát triển, nạp thư
 - Trang bình thường không bị nhận nhầm.
 - Mất mạng vẫn tra được.
 - Tab Network chỉ có lượt tải `loi.json`, không gửi đi gì khác.
-- Ít nhất 5 mục `da_thu` trên trang thật. Ưu tiên các trang không cần tài khoản doanh nghiệp.
+- Có mục `da_thu` trên trang thật, và mục chưa thử phải ghi rõ là chưa thử. Mốc ban đầu là 5 mục; bản 1.0 phát hành với 2 mục, phần còn lại thử tiếp sau.
 
 ## 11. Thứ tự làm
 
@@ -216,7 +216,7 @@ JavaScript thuần, không thư viện khi chạy. Khi phát triển, nạp thư
 | 3. Ô tự gõ, mọi trạng thái, tiếng Anh | `v0.2.0` |
 | 4. Chia sẻ, mẫu góp ý, GitHub Actions | `v0.3.0` |
 | 5. Ô form đang sai | `v0.4.0` |
-| 6. Thử lại 5 mục, README, PRIVACY, icon | `v1.0.0` trên GitHub |
+| 6. Thử lại một số mục, README, PRIVACY, icon | `v1.0.0` trên GitHub |
 | 7. Đăng Chrome Web Store | Gửi duyệt |
 
 ## 12. Giới hạn và rủi ro
