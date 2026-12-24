@@ -4,7 +4,7 @@ Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xe
 
 Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
 
-> **Bản thử nghiệm 0.2.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
+> **Bản thử nghiệm 0.3.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
 
 ## Ví dụ
 
@@ -35,13 +35,21 @@ Chạy test: `npm test`
 
 Gỡ Kẹt chỉ đọc trang khi bạn bấm icon, và xử lý ngay trên máy bạn. Thứ duy nhất nó tải từ mạng là file `loi.json` ở repo này, tối đa một lần mỗi ngày.
 
+Khi bạn bấm **Chia sẻ cách sửa**, nội dung chỉ được điền sẵn vào GitHub. Bạn xem lại và tự bấm gửi.
+
+## Đóng góp
+
+Bạn từng gặp và tự sửa được một lỗi khó hiểu? Bấm **Chia sẻ cách sửa** trong Gỡ Kẹt, hoặc [mở mẫu góp ý](https://github.com/Devil-2502/go-ket/issues/new?template=gop-y.yml).
+
+Lỗi mà bạn tự gặp quý hơn lỗi chép từ nơi khác. Kho không nhận cách lách kiểm tra danh tính, khai sai, tắt bảo mật, và không nhận thông tin cá nhân.
+
 ## Tiến độ
 
 - [x] Kho dữ liệu và phần tra kho
 - [x] Popup, đọc trang, đóng gói
 - [x] Ô tự gõ để tìm, giao diện tiếng Anh
 - [ ] Chỉ ra ô form đang sai
-- [ ] Chia sẻ cách sửa qua GitHub
+- [x] Chia sẻ cách sửa qua GitHub
 - [ ] Phát hành 1.0
 
 Chi tiết: [bản thiết kế](docs/thiet-ke-1.0.md).

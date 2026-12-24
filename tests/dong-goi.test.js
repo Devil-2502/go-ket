@@ -44,8 +44,8 @@ test('bản tiếng Anh đủ câu và đủ chỗ điền như bản tiếng Vi
 
 test('mọi câu chữ mà popup dùng đều có trong _locales', async () => {
   const cau = await doc('src/_locales/vi/messages.json');
-  const nguon = (await readFile('src/popup.js', 'utf8')) + (await readFile('src/manifest.json', 'utf8'));
-  const dung = [...nguon.matchAll(/\bt\('(\w+)'|__MSG_(\w+)__/g)].map((m) => m[1] ?? m[2]);
+  const nguon = (await readFile('src/popup.js', 'utf8')) + (await readFile('src/form-chia-se.js', 'utf8')) + (await readFile('src/manifest.json', 'utf8'));
+  const dung = [...nguon.matchAll(/\bt\('(\w+)'|__MSG_(\w+)__|'(cs_\w+)'/g)].map((m) => m[1] ?? m[2] ?? m[3]);
   assert.ok(dung.length > 5);
   for (const k of dung) assert.equal(typeof cau[k]?.message, 'string', k);
 });

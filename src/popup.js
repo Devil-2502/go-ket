@@ -1,6 +1,7 @@
 import { napKho, canTai, taiKho } from './kho.js';
 import { tenMienCua, lapKetQua } from './ket-qua.js';
 import { timTuDo } from './tim-loi.js';
+import { ganFormChiaSe } from './form-chia-se.js';
 
 const t = (khoa, ...thay) => chrome.i18n.getMessage(khoa, thay.map(String));
 const vung = document.getElementById('ket-qua');
@@ -103,13 +104,14 @@ async function chay() {
   const [[tab], kho] = await Promise.all([chrome.tabs.query({ active: true, currentWindow: true }), napKho({ boNho, goiSan })]);
   const tenMien = tenMienCua(tab?.url);
   document.getElementById('ten-mien').textContent = tenMien ?? '';
+  ganFormChiaSe({ t, tenMien, cauDangGo: () => oTim.value });
   const chu = tenMien === null ? null : await docTrang(tab.id);
 
   let { muc } = kho;
   const veLai = () => (oTim.value.trim() ? hienTimKiem(timTuDo(muc, oTim.value)) : hien(lapKetQua(muc, tenMien, chu)));
   oTim.addEventListener('input', veLai);
   veLai();
-  if (!vung.querySelector('.the')) oTim.focus(); // chưa có kết quả thì gõ tìm được ngay
+  if (!vung.querySelector('.the') && document.activeElement === document.body) oTim.focus(); // chưa có kết quả thì gõ tìm được ngay
 
   // Đã có kết quả rồi mới tải bản mới, để người dùng không phải chờ mạng.
   if (!canTai(kho.lucTai, Date.now())) return;

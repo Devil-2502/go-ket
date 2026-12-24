@@ -213,8 +213,8 @@ JavaScript thuần, không thư viện khi chạy. Khi phát triển, nạp thư
 | 1. `tim-loi.js`, `kho.js`, test | Chạy test ra đúng cách sửa |
 | 2. Popup, đọc trang, đóng gói | Nạp vào Chrome và dùng được: `v0.1.0` |
 | 3. Ô tự gõ, mọi trạng thái, tiếng Anh | `v0.2.0` |
-| 4. Ô form đang sai | `v0.3.0` |
-| 5. Chia sẻ, mẫu góp ý, GitHub Actions | `v0.4.0` |
+| 4. Chia sẻ, mẫu góp ý, GitHub Actions | `v0.3.0` |
+| 5. Ô form đang sai | `v0.4.0` |
 | 6. Thử lại 5 mục, README, PRIVACY, icon | `v1.0.0` trên GitHub |
 | 7. Đăng Chrome Web Store | Gửi duyệt |
 

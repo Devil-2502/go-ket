@@ -1,0 +1,52 @@
+name: Góp cách sửa lỗi
+description: Chia sẻ một thông báo lỗi bạn đã gặp và cách bạn sửa được
+title: "Góp ý: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn! Nội dung này sẽ **công khai**. Đừng ghi số CCCD, số điện thoại, email, mã hồ sơ hay mật khẩu.
+  - type: input
+    id: ten_mien
+    attributes:
+      label: Trang web
+      description: Chỉ ghi tên miền, không ghi cả đường link.
+      placeholder: vidu.vn
+    validations:
+      required: true
+  - type: textarea
+    id: loi
+    attributes:
+      label: Câu báo lỗi
+      description: Chép đúng từng chữ như trên trang.
+    validations:
+      required: true
+  - type: textarea
+    id: cach_sua
+    attributes:
+      label: Bạn đã sửa thế nào?
+    validations:
+      required: true
+  - type: input
+    id: buoc
+    attributes:
+      label: Lúc đó bạn đang làm gì?
+      placeholder: Ví dụ tải ảnh chân dung
+  - type: dropdown
+    id: da_thu
+    attributes:
+      label: Bạn có tự gặp và tự sửa được lỗi này không?
+      options:
+        - Có, mình đã sửa được
+        - Không, mình đọc ở nơi khác (ghi link nguồn vào ô cách sửa)
+    validations:
+      required: true
+  - type: checkboxes
+    id: xac_nhan
+    attributes:
+      label: Xác nhận
+      options:
+        - label: Không có thông tin cá nhân của mình hay của người khác.
+          required: true
+        - label: Cách sửa không lách kiểm tra danh tính, không khai sai và không yêu cầu tắt bảo mật.
+          required: true

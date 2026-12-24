@@ -10,7 +10,7 @@ const DAI_TOI_DA = 2_000_000;
 const DUOI_CHUNG = new Set(['gov.vn', 'com.vn', 'edu.vn', 'net.vn', 'org.vn', 'co.uk', 'com.au', 'co.jp', 'github.io']);
 
 const laChu = (v, min, max) => typeof v === 'string' && v.trim().length >= min && v.length <= max;
-const laTenMien = (d) =>
+export const laTenMien = (d) =>
   typeof d === 'string' && /^([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*[a-z0-9]$/.test(d) && !DUOI_CHUNG.has(d);
 const laNgay = (v) => {
   if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;

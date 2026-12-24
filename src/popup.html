@@ -13,6 +13,22 @@
   </header>
   <input id="o-tim" type="search" autocomplete="off" spellcheck="false" maxlength="300">
   <main id="ket-qua" aria-live="polite"></main>
+  <footer><button id="mo-chia-se" type="button" class="phu"></button></footer>
+  <form id="chia-se" novalidate hidden>
+    <p id="cs-mo-dau" class="goi-y"></p>
+    <label for="cs-tenMien"></label>
+    <input id="cs-tenMien" autocomplete="off" spellcheck="false" maxlength="2000">
+    <p id="cs-tenMien-sai" class="sai" role="alert" hidden></p>
+    <label for="cs-loi"></label>
+    <textarea id="cs-loi" rows="2" maxlength="300"></textarea>
+    <p id="cs-loi-sai" class="sai" role="alert" hidden></p>
+    <label for="cs-cachSua"></label>
+    <textarea id="cs-cachSua" rows="4" maxlength="600"></textarea>
+    <p id="cs-cachSua-sai" class="sai" role="alert" hidden></p>
+    <p id="cs-ca-nhan" class="canh" role="status" hidden></p>
+    <p id="cs-cong-khai" class="goi-y"></p>
+    <div class="nut"><button type="submit" class="chinh"></button><button id="cs-huy" type="button" class="phu"></button></div>
+  </form>
   <script type="module" src="popup.js"></script>
 </body>
 </html>

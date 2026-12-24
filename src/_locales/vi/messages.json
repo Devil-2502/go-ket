@@ -20,5 +20,17 @@
   "tim_ra": {"message": "$SO$ lỗi gần giống nhất", "placeholders": {"so": {"content": "$1"}}},
   "tim_khong_ra": {"message": "Không có lỗi nào giống câu này"},
   "tim_khong_ra_goi_y": {"message": "Thử gõ ít từ hơn, chỉ giữ những từ chính trong thông báo."},
-  "ngon_ngu_kho": {"message": ""}
+  "ngon_ngu_kho": {"message": ""},
+  "chia_se": {"message": "Chia sẻ cách sửa"},
+  "chia_se_mo_dau": {"message": "Bạn đã tự sửa được một lỗi? Ghi lại để người sau đỡ mất công."},
+  "cs_trang": {"message": "Trang web"},
+  "cs_loi": {"message": "Câu báo lỗi, chép đúng từng chữ"},
+  "cs_cach": {"message": "Bạn đã sửa thế nào?"},
+  "cs_trang_sai": {"message": "Ghi tên miền, ví dụ vidu.vn."},
+  "cs_loi_sai": {"message": "Cần từ 5 đến 300 ký tự."},
+  "cs_cach_sai": {"message": "Cần từ 10 đến 600 ký tự. Nếu đã đủ mà vẫn báo, hãy viết ngắn lại."},
+  "cs_ca_nhan": {"message": "Có vẻ còn email, số điện thoại hoặc số giấy tờ. Hãy xóa trước khi gửi."},
+  "cs_cong_khai": {"message": "Góp ý sẽ công khai trên GitHub. Bạn cần tài khoản GitHub và sẽ tự bấm gửi ở đó."},
+  "cs_tiep": {"message": "Mở GitHub để gửi"},
+  "cs_huy": {"message": "Hủy"}
 }
