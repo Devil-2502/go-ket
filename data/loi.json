@@ -1454,6 +1454,177 @@
       "ngay_thu": null
     },
     {
+      "id": "youtube-vi-ngung-xu-ly",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Đã ngừng xử lý",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": "File bị cắt ngang hoặc hỏng, hoặc mạng tải lên quá chậm.",
+      "cach_sua": "Mở video trên máy xem có chạy hết không, xuất lại đúng định dạng YouTube hỗ trợ rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-tu-choi-tep",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Máy chủ đã từ chối tệp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sai định dạng file.",
+      "cach_sua": "Đổi sang định dạng YouTube hỗ trợ, ví dụ MP4, rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-tep-qua-nho",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Tệp quá nhỏ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File nhỏ hơn 2 KB, thường do xuất video bị lỗi.",
+      "cach_sua": "Kiểm tra đã chọn đúng file chưa, xuất lại video rồi tải lên.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-loi-mang",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Đã xảy ra lỗi mạng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Cập nhật trình duyệt lên bản mới nhất rồi thử lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-loi-gui-du-lieu",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Đã xảy ra lỗi khi gửi dữ liệu qua mạng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Cập nhật trình duyệt lên bản mới nhất rồi thử lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-khong-mong-muon",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Chúng tôi đã gặp phải vấn đề không mong muốn",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sự cố tạm thời.",
+      "cach_sua": "Chờ vài phút rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-mov-trong",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Không thành công (tệp .mov trống)",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File QuickTime chỉ lưu liên kết tới video, không chứa video thật.",
+      "cach_sua": "Khi lưu trong QuickTime, chọn \"Save as a self-contained movie\" rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-het-luot",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Đã đạt giới hạn tải video lên hằng ngày",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Kênh đã tải đủ số video cho phép trong một ngày.",
+      "cach_sua": "Chờ 24 giờ rồi tải tiếp.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-vi-khong-ho-tro-tai-len",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Trạng thái kênh hoặc chế độ cài đặt tài khoản hiện không hỗ trợ việc tải lên",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Kênh đang bị cảnh cáo vi phạm, hoặc quản trị viên trường hay công ty đã bật chế độ hạn chế.",
+      "cach_sua": "Xem kênh có cảnh cáo nào trong YouTube Studio không. Nếu dùng tài khoản trường hoặc công ty, hỏi quản trị viên.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=vi",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
       "id": "ds160-loi-xu-ly-anh",
       "trang": "Đơn xin visa Mỹ DS-160",
       "ten_mien": [

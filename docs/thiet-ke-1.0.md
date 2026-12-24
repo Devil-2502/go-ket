@@ -223,7 +223,7 @@ JavaScript thuần, không thư viện khi chạy. Khi phát triển, nạp thư
 
 - **Kho mau cũ.** Các cổng nhà nước đang gộp về `dichvucong.gov.vn`, nên mục về hộ chiếu và thuế có thể hết đúng. Cách xử lý: `trang_thai`, và rà lại kho mỗi 3 tháng.
 - **Câu lỗi đổi một chữ là không khớp.** Người dùng còn ô tự gõ và danh sách lỗi cùng trang.
-- **Trang quốc tế có nhiều ngôn ngữ.** Mục của Google, YouTube, DS-160 đang ghi câu tiếng Anh, nên không tự khớp khi giao diện là tiếng Việt. Cần bổ sung câu tiếng Việt lấy từ trang thật.
+- **Trang quốc tế có nhiều ngôn ngữ.** Mục của tài khoản Google, Drive và DS-160 đang ghi câu tiếng Anh, nên không tự khớp khi giao diện là tiếng Việt. Cần bổ sung câu tiếng Việt lấy từ trang thật.
 - **Thông báo biến mất nhanh hoặc hộp thoại `alert`**: phải tự gõ.
 - **Khung nhúng từ tên miền khác**: có thể không đọc được.
 - **Muốn chia sẻ phải có tài khoản GitHub**, nên sẽ ít người góp.

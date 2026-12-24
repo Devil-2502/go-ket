@@ -8,9 +8,14 @@ const t = (khoa, ...thay) => chrome.i18n.getMessage(khoa, thay.map(String));
 const vung = document.getElementById('ket-qua');
 const oTim = document.getElementById('o-tim');
 
+// Kho đã lưu chỉ dùng cho đúng phiên bản đã lưu nó: cài bản mới thì dùng kho đi kèm bản đó.
+const ban = chrome.runtime.getManifest().version;
 const boNho = {
-  doc: async () => (await chrome.storage.local.get('kho')).kho,
-  ghi: (kho) => chrome.storage.local.set({ kho }),
+  doc: async () => {
+    const { kho } = await chrome.storage.local.get('kho');
+    return kho?.ban === ban ? kho : undefined;
+  },
+  ghi: (kho) => chrome.storage.local.set({ kho: { ...kho, ban } }),
 };
 const goiSan = async () => (await fetch(chrome.runtime.getURL('data/loi.json'))).json();
 
