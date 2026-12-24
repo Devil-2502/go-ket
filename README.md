@@ -1,8 +1,10 @@
 # Gỡ Kẹt
 
-Trang web báo lỗi mà không nói phải sửa gì? Gỡ Kẹt là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
+Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xem cách sửa ngay tại trang đó.
 
-> **Đang xây dựng.** Hiện đã có kho dữ liệu và phần tra kho. Extension cho Chrome chưa dùng được.
+Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
+
+> **Bản thử nghiệm 0.2.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
 
 ## Ví dụ
 
@@ -19,19 +21,25 @@ Các mục hiện được tổng hợp từ trang hướng dẫn và **chưa đ
 
 Dự án này không thuộc và không đại diện cho cơ quan hay công ty nào có tên trong kho.
 
-## Chạy thử
+## Cài thử
 
-Cần Node.js 22 trở lên, không phải cài thêm thư viện:
+Cần Chrome 120 trở lên trên máy tính và Node.js 22 trở lên. Không phải cài thêm thư viện.
 
-```
-npm test
-```
+1. Tải repo về, mở terminal trong thư mục đó và chạy `npm run build`.
+2. Mở `chrome://extensions`, bật **Developer mode**.
+3. Bấm **Load unpacked** và chọn thư mục `dist`.
+
+Chạy test: `npm test`
+
+## Riêng tư
+
+Gỡ Kẹt chỉ đọc trang khi bạn bấm icon, và xử lý ngay trên máy bạn. Thứ duy nhất nó tải từ mạng là file `loi.json` ở repo này, tối đa một lần mỗi ngày.
 
 ## Tiến độ
 
 - [x] Kho dữ liệu và phần tra kho
-- [ ] Popup, đọc trang, đóng gói
-- [ ] Ô tự gõ để tìm, giao diện tiếng Anh
+- [x] Popup, đọc trang, đóng gói
+- [x] Ô tự gõ để tìm, giao diện tiếng Anh
 - [ ] Chỉ ra ô form đang sai
 - [ ] Chia sẻ cách sửa qua GitHub
 - [ ] Phát hành 1.0

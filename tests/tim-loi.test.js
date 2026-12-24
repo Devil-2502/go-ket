@@ -70,6 +70,16 @@ test('tự gõ không dấu vẫn ra', () => {
   assert.equal(timTuDo([{ id: 'd', loi: 'Đã hết hạn' }], 'da het han')[0].id, 'd');
 });
 
+test('tự gõ kèm tên trang thì ưu tiên trang đó', () => {
+  const ds = [
+    { id: 'thue', trang: 'Cổng Thuế', loi: 'Sai mã pin' },
+    { id: 'yt', trang: 'YouTube Studio', loi: 'Rejected (file too small)' },
+    { id: 'hq', trang: 'Hải quan', loi: 'Sai mã pin' },
+  ];
+  assert.equal(timTuDo(ds, 'hai quan sai ma pin')[0].id, 'hq');
+  assert.equal(timTuDo(ds, 'youtube rejected')[0].id, 'yt');
+});
+
 test('tự gõ: rỗng, không liên quan, giới hạn số kết quả', () => {
   assert.deepEqual(timTuDo(muc, '  '), []);
   assert.deepEqual(timTuDo(muc, 'xyz abc'), []);

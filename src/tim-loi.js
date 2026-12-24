@@ -54,7 +54,8 @@ export function timTuDo(muc, cau, toiDa = 5) {
   return muc
     .map((m) => {
       const co = tachTu(m.loi);
-      const trung = [...can].filter((t) => co.has(t)).length;
+      const coCaTrang = new Set([...co, ...tachTu(m.trang)]);
+      const trung = [...can].filter((t) => coCaTrang.has(t)).length;
       return { m, trung, doPhu: trung / co.size };
     })
     .filter((x) => x.trung > 0 && x.trung >= can.size / 2)
