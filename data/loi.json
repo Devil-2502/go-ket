@@ -1511,6 +1511,25 @@
       "ngay_thu": null
     },
     {
+      "id": "youtube-vi-khong-doc-duoc-tep",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Không thể đọc hoặc tìm thấy tệp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File trống (0 KB), hoặc file đã bị xóa hay chuyển chỗ sau khi chọn.",
+      "cach_sua": "Xem dung lượng file trên máy. Nếu là 0 KB thì xuất hoặc chép lại video, rồi chọn lại file và tải lên.",
+      "nguon": "https://github.com/Devil-2502/go-ket",
+      "loai_nguon": "nguoi_dung",
+      "ngay_nguon": "2026-12-24",
+      "trang_thai": "da_thu",
+      "ngay_thu": "2026-12-24"
+    },
+    {
       "id": "youtube-vi-loi-mang",
       "trang": "YouTube Studio",
       "ten_mien": [
