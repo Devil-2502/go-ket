@@ -19,7 +19,7 @@ GỠ KẸT GIÚP BẠN
 • Chia sẻ cách bạn đã tự sửa được để giúp người sau.
 
 KHO LỖI
-Kho đang ghi lại lỗi của một số trang như hộ chiếu trực tuyến, thi đánh giá năng lực HSA, thuế, đấu thầu, YouTube và Google Drive. Kho còn nhỏ và đang được bổ sung. Mỗi mục đều có link nguồn và ghi rõ đã được thử lại hay chưa.
+Kho tập trung vào các trang được dùng ở Việt Nam, còn nhỏ và đang được bổ sung. Mỗi mục đều có link nguồn và ghi rõ đã được thử lại hay chưa.
 
 RIÊNG TƯ
 • Chỉ đọc trang khi bạn bấm icon, và xử lý ngay trên máy bạn.
@@ -103,6 +103,7 @@ Tích cả ba cam kết ở cuối. Cả ba đều đúng với Gỡ Kẹt: khô
 
 ## Trước khi bấm Submit
 
+- [ ] Mô tả không liệt kê tên các trang trong kho. Bản nộp ngày 24/12/2026 bị từ chối vì lỗi này (Yellow Argon, quá nhiều từ khóa).
 - [ ] Mô tả vẫn ghi rõ kho còn nhỏ và mỗi mục cho biết đã thử lại hay chưa.
 - [ ] `PRIVACY.md` đã lên GitHub và link mở được khi không đăng nhập.
 - [ ] Đã chạy `npm test` và `npm run build`, dùng đúng file zip mới nhất.
