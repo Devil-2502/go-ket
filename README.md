@@ -4,7 +4,7 @@ Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xe
 
 Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
 
-> **Bản thử nghiệm 0.3.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
+> **Bản thử nghiệm 0.4.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
 
 ## Ví dụ
 
@@ -48,7 +48,7 @@ Lỗi mà bạn tự gặp quý hơn lỗi chép từ nơi khác. Kho không nh�
 - [x] Kho dữ liệu và phần tra kho
 - [x] Popup, đọc trang, đóng gói
 - [x] Ô tự gõ để tìm, giao diện tiếng Anh
-- [ ] Chỉ ra ô form đang sai
+- [x] Chỉ ra ô form đang sai
 - [x] Chia sẻ cách sửa qua GitHub
 - [ ] Phát hành 1.0
 

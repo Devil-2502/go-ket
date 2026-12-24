@@ -1,6 +1,7 @@
 import { napKho, canTai, taiKho } from './kho.js';
 import { tenMienCua, lapKetQua } from './ket-qua.js';
 import { timTuDo } from './tim-loi.js';
+import { lapDanhSachO } from './o-form.js';
 import { ganFormChiaSe } from './form-chia-se.js';
 
 const t = (khoa, ...thay) => chrome.i18n.getMessage(khoa, thay.map(String));
@@ -66,17 +67,37 @@ function hienTimKiem(muc) {
   else thayNoiDung([tao('p', 'tieu-de', t('tim_khong_ra')), tao('p', 'goi-y', t('tim_khong_ra_goi_y'))]);
 }
 
-function hien({ kieu, khop, cungTrang }) {
+function phanOForm({ sai, tongSai, trong }) {
+  if (!sai.length && !trong.length) return [];
+  const phan = tao('section', 'o-form');
+  phan.append(tao('p', 'tieu-de', t('of_tieu_de')));
+  const ul = tao('ul');
+  for (const o of sai) {
+    const li = tao('li');
+    li.append(tao('strong', '', o.ten), ': ' + t(o.khoa, ...o.thay));
+    ul.append(li);
+  }
+  if (tongSai > sai.length) ul.append(tao('li', '', t('of_con_nua', tongSai - sai.length)));
+  if (trong.length) {
+    const dau = trong.slice(0, 5).join(', ');
+    ul.append(tao('li', '', t('of_trong', trong.length, trong.length > 5 ? `${dau}...` : dau)));
+  }
+  phan.append(ul);
+  return [phan];
+}
+
+function hien({ kieu, khop, cungTrang }, oForm) {
   const ds = [];
+  const phanO = phanOForm(oForm);
   if (kieu === 'co') {
-    ds.push(tao('p', 'tieu-de', t('tim_thay', khop.length)), ...danhSach(khop));
+    ds.push(tao('p', 'tieu-de', t('tim_thay', khop.length)), ...danhSach(khop), ...phanO);
   } else {
     const cau = {
       chua_khop: [t('chua_khop'), t('chua_khop_goi_y')],
       chua_co_trang: [t('chua_co_trang'), t('chua_co_trang_goi_y')],
       khong_doc_duoc: [t('khong_doc_duoc'), t('khong_doc_duoc_goi_y')],
     }[kieu];
-    ds.push(tao('p', 'tieu-de', cau[0]), tao('p', 'goi-y', cau[1]));
+    ds.push(...phanO, tao('p', phanO.length ? 'goi-y' : 'tieu-de', cau[0]), tao('p', 'goi-y', cau[1]));
   }
   if (cungTrang.length) {
     const khac = tao('details');
@@ -90,7 +111,8 @@ function hien({ kieu, khop, cungTrang }) {
 async function docTrang(tabId) {
   try {
     const khung = await chrome.scripting.executeScript({ target: { tabId, allFrames: true }, files: ['doc-trang.js'] });
-    return khung.map((k) => k.result ?? '').join('\n');
+    const doc = khung.map((k) => k.result).filter(Boolean);
+    return { chu: doc.map((d) => d.chu).join('\n'), o: doc.flatMap((d) => d.o) };
   } catch {
     return null; // Chrome chặn trang này.
   }
@@ -105,13 +127,15 @@ async function chay() {
   const tenMien = tenMienCua(tab?.url);
   document.getElementById('ten-mien').textContent = tenMien ?? '';
   ganFormChiaSe({ t, tenMien, cauDangGo: () => oTim.value });
-  const chu = tenMien === null ? null : await docTrang(tab.id);
+  const trang = tenMien === null ? null : await docTrang(tab.id);
+  const chu = trang?.chu ?? null;
+  const oForm = lapDanhSachO(trang?.o ?? []);
 
   let { muc } = kho;
-  const veLai = () => (oTim.value.trim() ? hienTimKiem(timTuDo(muc, oTim.value)) : hien(lapKetQua(muc, tenMien, chu)));
+  const veLai = () => (oTim.value.trim() ? hienTimKiem(timTuDo(muc, oTim.value)) : hien(lapKetQua(muc, tenMien, chu), oForm));
   oTim.addEventListener('input', veLai);
   veLai();
-  if (!vung.querySelector('.the') && document.activeElement === document.body) oTim.focus(); // chưa có kết quả thì gõ tìm được ngay
+  if (!vung.querySelector('.the, .o-form') && document.activeElement === document.body) oTim.focus(); // chưa có kết quả thì gõ tìm được ngay
 
   // Đã có kết quả rồi mới tải bản mới, để người dùng không phải chờ mạng.
   if (!canTai(kho.lucTai, Date.now())) return;

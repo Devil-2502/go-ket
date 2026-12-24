@@ -54,3 +54,9 @@ button:hover { filter: brightness(1.1); }
 #chia-se .canh { margin-top: 10px; }
 #chia-se #cs-cong-khai { margin-top: 10px !important; font-size: 12px; }
 .nut { display: flex; gap: 8px; margin-top: 12px; }
+.o-form { margin-bottom: 12px; }
+.the ~ .o-form { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--vach); }
+.o-form p { margin: 0; }
+.o-form ul { margin: 6px 0 0; padding-left: 18px; }
+.o-form li { margin-top: 5px; overflow-wrap: anywhere; }
+.o-form li::marker { color: var(--loi-chu); }
