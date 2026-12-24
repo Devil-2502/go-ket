@@ -24,7 +24,7 @@ export async function ganFormChiaSe({ t, tenMien, cauDangGo }) {
   $('cs-ca-nhan').textContent = t('cs_ca_nhan');
   $('mo-chia-se').textContent = t('chia_se');
   form.querySelector('.chinh').textContent = t('cs_tiep');
-  $('cs-huy').textContent = t('cs_huy');
+  $('cs-quay-lai').textContent = t('cs_quay_lai');
 
   const chuyen = (moForm) => {
     form.hidden = !moForm;
@@ -71,8 +71,11 @@ export async function ganFormChiaSe({ t, tenMien, cauDangGo }) {
     soatCaNhan();
     luuNhap();
   });
-  $('cs-huy').addEventListener('click', async () => {
-    await nhap.xoa();
+  $('cs-quay-lai').addEventListener('click', async () => {
+    // Giữ bản nháp để bấm Chia sẻ là viết tiếp được, nhưng không tự mở form lần sau.
+    const v = giaTri();
+    if (coNoiDung(v)) await nhap.ghi(v);
+    else await nhap.xoa();
     chuyen(false);
     $('mo-chia-se').focus();
   });
@@ -88,5 +91,5 @@ export async function ganFormChiaSe({ t, tenMien, cauDangGo }) {
 
   // Chỉ tự mở lại ở đúng trang đang viết dở. Ở trang khác, popup vẫn tra lỗi như thường.
   const cu = await nhap.doc();
-  if (coNoiDung(cu) && cu.moTu === tenMien) mo(cu, 'cachSua');
+  if (coNoiDung(cu) && 'moTu' in cu && cu.moTu === tenMien) mo(cu, 'cachSua');
 }

@@ -4,7 +4,7 @@ Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xe
 
 Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
 
-> **Bản thử nghiệm 0.4.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
+> **Bản thử nghiệm 0.5.** Đã nạp thủ công vào Chrome được, chưa có trên Chrome Web Store.
 
 ## Ví dụ
 
@@ -36,6 +36,8 @@ Chạy test: `npm test`
 Gỡ Kẹt chỉ đọc trang khi bạn bấm icon, và xử lý ngay trên máy bạn. Thứ duy nhất nó tải từ mạng là file `loi.json` ở repo này, tối đa một lần mỗi ngày.
 
 Khi bạn bấm **Chia sẻ cách sửa**, nội dung chỉ được điền sẵn vào GitHub. Bạn xem lại và tự bấm gửi.
+
+Chi tiết: [Chính sách riêng tư](PRIVACY.md).
 
 ## Đóng góp
 

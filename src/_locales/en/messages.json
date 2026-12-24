@@ -32,7 +32,7 @@
   "cs_ca_nhan": {"message": "This seems to contain an email, phone or ID number. Remove it before sending."},
   "cs_cong_khai": {"message": "Your note will be public on GitHub. You need a GitHub account and will submit it there yourself."},
   "cs_tiep": {"message": "Open GitHub to submit"},
-  "cs_huy": {"message": "Cancel"},
+  "cs_quay_lai": {"message": "Back"},
   "of_tieu_de": {"message": "Fields that need fixing"},
   "of_trong": {"message": "Required and still empty ($SO$): $TEN$", "placeholders": {"so": {"content": "$1"}, "ten": {"content": "$2"}}},
   "of_con_nua": {"message": "and $SO$ more", "placeholders": {"so": {"content": "$1"}}},

@@ -181,6 +181,7 @@ go-ket/
 ├── tests/                     test và trang HTML giả lập
 ├── .github/                   mẫu góp ý, GitHub Actions
 ├── docs/thiet-ke-1.0.md
+├── store/                     ảnh và nội dung đăng Chrome Web Store
 └── README.md, PRIVACY.md, LICENSE (MIT)
 ```
 

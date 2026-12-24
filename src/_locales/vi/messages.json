@@ -32,7 +32,7 @@
   "cs_ca_nhan": {"message": "Có vẻ còn email, số điện thoại hoặc số giấy tờ. Hãy xóa trước khi gửi."},
   "cs_cong_khai": {"message": "Góp ý sẽ công khai trên GitHub. Bạn cần tài khoản GitHub và sẽ tự bấm gửi ở đó."},
   "cs_tiep": {"message": "Mở GitHub để gửi"},
-  "cs_huy": {"message": "Hủy"},
+  "cs_quay_lai": {"message": "Quay lại"},
   "of_tieu_de": {"message": "Ô đang điền chưa đúng"},
   "of_trong": {"message": "Còn $SO$ ô bắt buộc chưa điền: $TEN$", "placeholders": {"so": {"content": "$1"}, "ten": {"content": "$2"}}},
   "of_con_nua": {"message": "và $SO$ ô khác", "placeholders": {"so": {"content": "$1"}}},
