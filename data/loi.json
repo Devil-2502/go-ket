@@ -1,0 +1,1493 @@
+{
+  "phien_ban": 1,
+  "muc": [
+    {
+      "id": "ho-chieu-anh-ngang-nho",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "Độ lớn theo phương ngang của ảnh không đủ (pixel)",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh có độ phân giải quá thấp.",
+      "cach_sua": "Dùng file ảnh gốc có độ phân giải cao hơn.",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-phong-nen-xam",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "Phông nền có độ xám không phù hợp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nền ảnh chưa đủ trắng.",
+      "cach_sua": "Chụp lại trước phông nền trắng.",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-khoang-cach-mat",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "Khoảng cách giữa 2 mắt quá nhỏ (pixel)",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Khuôn mặt chiếm phần quá nhỏ trong ảnh.",
+      "cach_sua": "Cắt ảnh sát khuôn mặt hơn, hoặc chụp lại và mở mắt to hơn.",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-kiem-tra-anh",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "kiểm tra ảnh",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": null,
+      "cach_sua": "Nhấn F5 rồi tải ảnh lại. Nếu vẫn lỗi, thử vào giờ vắng như buổi trưa hoặc tối.",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-khong-duoc-thao-tac",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Bấm bổ sung hồ sơ theo tin nhắn hoặc email",
+      "loi": "không được phép thao tác",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Đăng xuất rồi đăng nhập lại. Bấm vào tên tài khoản ở góc trên bên phải, chọn \"Quản lý hồ sơ đã nộp\", rồi bấm \"Cập nhật\".",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "hsa-cccd-khong-trung-khop",
+      "trang": "Đăng ký thi đánh giá năng lực HSA (ĐHQG Hà Nội)",
+      "ten_mien": [
+        "hsa.edu.vn",
+        "khaothi.vnu.edu.vn"
+      ],
+      "buoc": "Đăng ký tài khoản, nhập số CCCD và ảnh thẻ",
+      "loi": "Số CCCD không trùng khớp với dữ liệu trên Thẻ căn cước.",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nhập sai số CCCD, hoặc ảnh thẻ mờ nên hệ thống không đọc được.",
+      "cach_sua": "Kiểm tra lại số CCCD, họ tên, ngày sinh, giới tính. Sai thì phải sửa. Nếu tất cả đã đúng thì có thể bỏ qua cảnh báo và đi tiếp.",
+      "nguon": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "hsa-anh-chat-luong-thap",
+      "trang": "Đăng ký thi đánh giá năng lực HSA (ĐHQG Hà Nội)",
+      "ten_mien": [
+        "hsa.edu.vn",
+        "khaothi.vnu.edu.vn"
+      ],
+      "buoc": "Tải ảnh chân dung",
+      "loi": "Ảnh chân dung không chấp nhận do chất lượng thấp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh mờ, chỉnh sửa nhiều, chụp quá 6 tháng, chụp lại từ ảnh thẻ hoặc cắt từ CCCD.",
+      "cach_sua": "Dùng ảnh 4x6 bản điện tử, định dạng JPEG, dưới 5 MB, chụp trong 6 tháng gần đây và không chỉnh sửa.",
+      "nguon": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "hsa-truong-no-data",
+      "trang": "Đăng ký thi đánh giá năng lực HSA (ĐHQG Hà Nội)",
+      "ten_mien": [
+        "hsa.edu.vn",
+        "khaothi.vnu.edu.vn"
+      ],
+      "buoc": "Chọn trường THPT",
+      "loi": "No data",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": "Danh sách trường chưa tải được.",
+      "cach_sua": "Chọn một Tỉnh/TP khác rồi chọn lại Tỉnh/TP nơi bạn học. Nếu vẫn không thấy trường, gửi tên, địa chỉ và website của trường tới khaothi@vnu.edu.vn.",
+      "nguon": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-xml-null",
+      "trang": "Thuế điện tử",
+      "ten_mien": [
+        "thuedientu.gdt.gov.vn"
+      ],
+      "buoc": "Nộp tờ khai XML",
+      "loi": "Không đọc được nội dung file xml null-",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Định dạng ngày tháng trên máy tính không đúng.",
+      "cach_sua": "Đổi định dạng ngày của Windows sang dd/MM/yyyy. Nếu vẫn lỗi, cài lại HTKK bản mới nhất, xuất lại file XML rồi nộp lại.",
+      "nguon": "https://helpesign.misa.vn/knowledge-base/1-so-loi-khi-thuc-hien-nop-to-khai-bao-cao-tren-trang-thue-dien-tu-thuedientu-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "nghi_cu",
+      "ngay_thu": null
+    },
+    {
+      "id": "bhxh-email-da-dang-ky",
+      "trang": "Dịch vụ công BHXH (tài khoản VssID)",
+      "ten_mien": [
+        "dichvucong.baohiemxahoi.gov.vn"
+      ],
+      "buoc": "Đăng ký tài khoản cho con",
+      "loi": "Email đã được đăng ký cho mã số khác",
+      "nguyen_van": false,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Email đã gắn với một tài khoản khác, thường là tài khoản của ba mẹ.",
+      "cach_sua": "Dùng một email khác của bạn hoặc của con.",
+      "nguon": "https://hoatieu.vn/cac-loi-thuong-gap-khi-dang-ky-tai-khoan-vssid-207674",
+      "loai_nguon": "bao_chi_blog",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-so-khuon-mat",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "Số lượng khuôn mặt trong ảnh",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Cắt ảnh sát khuôn mặt hơn, hoặc chụp lại ảnh khác.",
+      "nguon": "https://congan.khanhhoa.gov.vn/vi/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": "2025-05-27",
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ho-chieu-anh-qua-2mb",
+      "trang": "Cổng dịch vụ công Bộ Công an",
+      "ten_mien": [
+        "dichvucong.bocongan.gov.vn"
+      ],
+      "buoc": "Tải ảnh chân dung làm hộ chiếu",
+      "loi": "file không được vượt quá 2MB",
+      "nguyen_van": false,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh nặng hơn 2 MB.",
+      "cach_sua": "Giảm dung lượng ảnh xuống dưới 2 MB rồi tải lại, nhưng đừng giảm quá nhiều vì hệ thống còn kiểm tra độ phân giải.",
+      "nguon": "https://congan.hanam.gov.vn/vi/news/thong-bao/huong-dan-giai-quyet-mot-so-vuong-mac-khi-nop-ho-so-cap-ho-chieu-tren-cong-dich-vu-cong-751.html",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "hsa-anh-cccd-thieu-khung",
+      "trang": "Đăng ký thi đánh giá năng lực HSA (ĐHQG Hà Nội)",
+      "ten_mien": [
+        "hsa.edu.vn",
+        "khaothi.vnu.edu.vn"
+      ],
+      "buoc": "Tải ảnh CCCD",
+      "loi": "Hình ảnh chứng minh nhân dân cần phải nằm đầy đủ trong khung hình",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh thẻ bị thiếu cạnh, nghiêng hoặc lóa.",
+      "cach_sua": "Chụp lại cho đủ 4 cạnh của thẻ, song song với khung hình, rõ nét và không lóa.",
+      "nguon": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "hsa-het-cho",
+      "trang": "Đăng ký thi đánh giá năng lực HSA (ĐHQG Hà Nội)",
+      "ten_mien": [
+        "hsa.edu.vn",
+        "khaothi.vnu.edu.vn"
+      ],
+      "buoc": "Chọn ca thi sau khi hủy ca",
+      "loi": "HẾT CHỖ",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": "Chỗ của ca vừa hủy không hiện lại ngay.",
+      "cach_sua": "Nếu bạn vừa hủy ca, chờ khoảng 60 phút sau lần hủy đầu, 4 ngày sau lần thứ hai, 7 ngày sau lần thứ ba rồi đăng ký lại.",
+      "nguon": "https://www.hsa.edu.vn/dien-dan/hoi-dap",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-sai-mat-khau",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Sai mật khẩu hoặc mã số thuế",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nhập sai, tài khoản chưa kích hoạt, hoặc bị khóa do sai nhiều lần.",
+      "cach_sua": "Kiểm tra lại mã số thuế và mật khẩu (có phân biệt hoa thường). Quên mật khẩu thì lấy lại qua email hoặc OTP. Chưa kích hoạt thì liên hệ cơ quan thuế.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-thong-tin-xac-thuc",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Thông tin xác thực không chính xác",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nhập sai, tài khoản chưa kích hoạt, hoặc bị khóa do sai nhiều lần.",
+      "cach_sua": "Kiểm tra lại mã số thuế và mật khẩu (có phân biệt hoa thường). Quên mật khẩu thì lấy lại qua email hoặc OTP. Chưa kích hoạt thì liên hệ cơ quan thuế.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-chua-cai-plugin",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Chưa cài đặt hoặc bật Plugin chữ ký số",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chưa cài phần mềm ký, hoặc trình duyệt đang chặn.",
+      "cach_sua": "Gỡ bản cũ, cài phần mềm ký mới nhất từ mục trợ giúp của chính cổng thuế. Trong cài đặt của riêng trang này, cho phép \"Local network access\", rồi đăng nhập lại.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-chua-cai-cong-cu-ky",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Chưa cài đặt công cụ ký điện tử",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Trình duyệt bản mới chặn trang web kết nối tới phần mềm ký trên máy.",
+      "cach_sua": "Bấm biểu tượng cạnh thanh địa chỉ, vào cài đặt của riêng trang này, cho phép \"Local network access\" rồi tải lại trang.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-loi-qua-trinh-ky",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Có lỗi xảy ra trong quá trình ký số",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": "Máy không xác minh được chứng thư trong USB, thường thấy dấu chấm than trên chứng thư.",
+      "cach_sua": "Xem chữ ký số do nhà cung cấp nào cấp, cài RootCA mới nhất từ trang của nhà cung cấp đó rồi ký lại.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-chu-ky-khong-hop-le",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp tờ khai",
+      "loi": "Chữ ký điện tử trên tờ khai không hợp lệ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "HTKK hoặc phần mềm ký là bản cũ.",
+      "cach_sua": "Cập nhật HTKK và phần mềm ký lên bản mới nhất, xuất lại file XML rồi ký và nộp lại. Vẫn lỗi thì ký file trên máy trước rồi mới tải lên.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-thuyet-minh-xls",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký phụ lục báo cáo tài chính",
+      "loi": "Thuyet_minh_bao_cao_tai_chinh.xls có lỗi",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Hệ thống không hỗ trợ ký file .xls.",
+      "cach_sua": "Mở file bằng Excel, lưu thành .xlsx rồi ký lại.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-khong-thay-serial",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Không tìm thấy chữ ký số với Serial đã chọn trong USB",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chữ ký số đã gia hạn hoặc thay mới nhưng hệ thống còn giữ số cũ.",
+      "cach_sua": "Vào Quản lý thông tin, cập nhật chữ ký số ở cả hai mục Khai thuế điện tử và Nộp thuế điện tử.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-loi-xu-ly-xml",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp file XML",
+      "loi": "Có lỗi xử lý khi nộp XML",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sai định dạng ngày, sai mã cơ quan thuế, hoặc sai mã thủ tục.",
+      "cach_sua": "Kiểm tra lại ba thông tin này trong tờ khai rồi xuất lại XML. Vẫn lỗi thì thử kê khai trực tuyến.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-chua-dang-ky-qua-mang",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp tờ khai",
+      "loi": "Hồ sơ chưa đăng ký nộp qua mạng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chưa đăng ký dịch vụ thuế điện tử, hoặc đăng nhập nhầm tài khoản.",
+      "cach_sua": "Đăng nhập đúng tài khoản mã số thuế, đăng ký dịch vụ Khai thuế và Nộp thuế điện tử, rồi chờ cơ quan thuế duyệt.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-sai-xsd",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp file XML",
+      "loi": "Tờ khai không đúng định dạng XSD",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File XML được tạo từ bản HTKK cũ.",
+      "cach_sua": "Cập nhật HTKK mới nhất, kê khai và xuất lại XML. Vẫn lỗi thì kê khai trực tuyến.",
+      "nguon": "https://htkk.vn/tong-hop-cac-loi-thuong-gap-tren-dich-vu-cong-thue-dien-tu-va-cach-khac-phuc/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-hsothuedtu",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp file XML",
+      "loi": "Cannot find the declaration of element 'HSoThueDTu'",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Cài lại phần mềm ký bản mới nhất, ký lại, rồi nộp qua Thủ tục hành chính > Nộp hồ sơ > Nộp XML.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-mau-da-nang-cap",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp file XML",
+      "loi": "Mẫu tờ khai đã được nâng cấp trên Hệ thống",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Nộp lại qua tab Thủ tục hành chính, chọn Nộp XML.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-sai-pin",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Sai mã pin hoặc không tìm thấy thiết bị chứng thư số",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Rút USB ra cắm lại và nhập đúng mã PIN. Nhập cẩn thận vì sai nhiều lần có thể bị khóa. Dùng ký từ xa thì kiểm tra tài khoản và mật khẩu.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-chung-thu-chua-dang-ky",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp tờ khai",
+      "loi": "Chứng thư số chưa được đăng ký với Cơ quan thuế",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Vừa gia hạn, thay mới hoặc đổi nhà cung cấp chữ ký số.",
+      "cach_sua": "Đăng nhập tài khoản quản lý (mã số thuế thêm -QL), vào Quản lý thông tin, bấm Thay đổi thông tin dịch vụ, cập nhật chữ ký số ở cả Khai thuế và Nộp thuế, gửi đi rồi nộp lại tờ khai.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-da-ton-tai-to-khai",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp tờ khai",
+      "loi": "Đã tồn tại tờ khai chính thức được chấp nhận",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Tra cứu hồ sơ đã nộp. Nếu tờ khai đó sai thì nộp tờ khai bổ sung, không nộp lại tờ khai chính thức.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-thong-tin-dn-khong-khop",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số tờ khai",
+      "loi": "Lỗi thông tin Doanh nghiệp không khớp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tên doanh nghiệp, mã số thuế hoặc email không khớp.",
+      "cach_sua": "Đối chiếu lại ba thông tin này, rồi làm Giấy đề nghị điều chỉnh thông tin trên trang thuế điện tử.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-nop-truc-tiep-buu-chinh",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp báo cáo tài chính",
+      "loi": "Đề nghị NNT thực hiện TTHC bằng hình thức trực tiếp hoặc gửi qua bưu chính",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Báo cáo tài chính phải nộp kèm tờ khai quyết toán, không nộp riêng.",
+      "cach_sua": "Nộp báo cáo tài chính dưới dạng phụ lục của tờ khai 03/TNDN.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-cho-xac-thuc-ky",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Ký số từ xa",
+      "loi": "Chờ xác thực ký số, vui lòng kiểm tra lại tình trạng hồ sơ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chưa xác nhận hết các yêu cầu ký trên điện thoại.",
+      "cach_sua": "Ký lại và xác nhận lần lượt từng yêu cầu trong ứng dụng ký. Không thấy yêu cầu thì đăng xuất ứng dụng, đăng nhập lại và kiểm tra chữ ký đã đăng ký trên cổng có khớp không.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-thieu-ma-cqt",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp file XML",
+      "loi": "Không tìm thấy thẻ maCQTNoiNop",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chưa khai cơ quan thuế quản lý trong phần mềm kế toán.",
+      "cach_sua": "Trong phần mềm kế toán, khai địa bàn hoạt động và cơ quan thuế, lưu lại, xuất lại XML rồi nộp.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thue-hieu-luc-2024",
+      "trang": "Cổng dịch vụ công ngành Thuế",
+      "ten_mien": [
+        "dichvucong.gdt.gov.vn"
+      ],
+      "buoc": "Nộp báo cáo tài chính",
+      "loi": "Tờ khai chỉ có hiệu lực đến năm 2024",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nộp thẳng file báo cáo tài chính theo thủ tục cũ.",
+      "cach_sua": "Nộp báo cáo tài chính dưới dạng phụ lục của tờ khai 03/TNDN.",
+      "nguon": "https://helpact.misa.vn/kb/cac-van-de-thuong-gap-khi-nop-bao-cao-tren-dich-vu-cong-https-dichvucong-gdt-gov-vn/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-to-chuc-khong-khop",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Đăng ký tài khoản tổ chức",
+      "loi": "Thông tin tổ chức không trùng khớp với cơ sở dữ liệu đăng ký doanh nghiệp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Thông tin khai lệch với dữ liệu đăng ký.",
+      "cach_sua": "So lại tên, mã số, ngày thành lập, địa chỉ và người đại diện với giấy đăng ký, sửa chỗ lệch rồi gửi lại.",
+      "nguon": "https://viettel-ca.com/loi-cong-dich-vu-cong-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-ma-dn-khong-khop",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Đăng ký tài khoản tổ chức",
+      "loi": "Mã số doanh nghiệp không trùng khớp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Mã số hoặc dữ liệu gắn với mã số chưa khớp.",
+      "cach_sua": "Đối chiếu mã số và thông tin người đại diện. Vẫn lỗi thì hỏi công an cấp xã nơi đặt trụ sở.",
+      "nguon": "https://viettel-ca.com/loi-cong-dich-vu-cong-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-nhieu-tab",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Bạn đã mở Nhiều hơn một Tab trên cùng một trình duyệt",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Trang đăng nhập đang mở ở nhiều tab.",
+      "cach_sua": "Đóng các tab thừa, chỉ giữ một tab rồi đăng nhập lại.",
+      "nguon": "https://viettel-ca.com/loi-cong-dich-vu-cong-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-muc-xac-thuc-thap",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Đăng nhập tài khoản tổ chức",
+      "loi": "mức xác thực thấp",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tài khoản chưa đủ mức định danh để dùng chức năng này.",
+      "cach_sua": "Kiểm tra tài khoản đã ở mức độ 2 và tài khoản tổ chức đã kích hoạt chưa. Nếu đã đủ, liên hệ bộ phận hỗ trợ của Cổng.",
+      "nguon": "https://viettel-ca.com/loi-cong-dich-vu-cong-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-khong-tim-thay-ho-so",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Tra cứu, thanh toán hồ sơ",
+      "loi": "Không tìm thấy hồ sơ nào thoả mãn điều kiện tìm kiếm",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sai mã hồ sơ hoặc mã bảo mật, hoặc hồ sơ nộp trước 29/05/2026.",
+      "cach_sua": "Nhập lại hai mã. Hồ sơ nộp trước 29/05/2026 thì tra ở vpcp.dichvucong.gov.vn.",
+      "nguon": "https://viettel-ca.com/loi-cong-dich-vu-cong-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dvcqg-du-lieu-dan-cu",
+      "trang": "Cổng Dịch vụ công quốc gia",
+      "ten_mien": [
+        "dichvucong.gov.vn"
+      ],
+      "buoc": "Đăng ký thuế",
+      "loi": "Thông tin của cá nhân tại cơ sở dữ liệu Quốc gia về dân cư không đầy đủ/không hợp lệ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Không tìm thấy dữ liệu dân cư khớp với thông tin đã nhập.",
+      "cach_sua": "Kiểm tra lại thông tin đã nhập. Nếu đã đúng, đến cơ quan công an để cập nhật dữ liệu dân cư.",
+      "nguon": "https://buonho.daklak.gov.vn/dang-ky-thue-lan-dau-va-thay-doi-thong-tin-dang-ky-thue-tren-cong-dich-vu-cong-quoc-gia-3466.html",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-sai-dang-nhap",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "tên người dùng và mật khẩu không hợp lệ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Tên đăng nhập là mã số thuế. Nhập lại mật khẩu, hoặc dùng chức năng Quên tài khoản.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-thieu-truong",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Khai hồ sơ",
+      "loi": "Bạn chưa nhập đầy đủ thông tin bắt buộc hoặc nhập chưa đúng định dạng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Có ô bắt buộc còn trống hoặc sai kiểu.",
+      "cach_sua": "Rà các ô có dấu (*), chú ý nhất là ô ngày tháng và ô số.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-hang-hoa-trong",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Khai hồ sơ",
+      "loi": "Hàng hóa không được trống",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Đã nhập hàng nhưng chưa đưa vào danh sách.",
+      "cach_sua": "Nhập đủ dòng hàng, bấm dấu cộng màu xanh để thêm vào danh sách, rồi mới lưu.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-phu-luc-trong",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "Phụ lục đính kèm không được trống",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Đã chọn tệp nhưng chưa bấm thêm.",
+      "cach_sua": "Chọn tệp rồi bấm Thêm (dấu cộng) hoặc Lưu trong cửa sổ tải lên.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-chua-chon-tep",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "Chưa chọn tệp tải lên",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Chọn tệp trước, sau đó mới bấm Thêm hoặc Lưu.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-tep-qua-nang",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "Dung lượng tải 1 file không được quá",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tệp nặng hơn giới hạn của thủ tục.",
+      "cach_sua": "Giảm chất lượng bản scan hoặc chia nhỏ tệp theo từng loại giấy tờ.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-tong-dung-luong",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "Tổng dung lượng tất cả file tải lên trong hồ sơ đã vượt quá",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Cộng tất cả các tệp thì vượt giới hạn.",
+      "cach_sua": "Giảm dung lượng từng bản scan và bỏ các tệp trùng.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-sai-dinh-dang-tep",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "File tải lên không đúng định dạng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Đổi tệp sang một trong các định dạng ghi trong thông báo.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-ten-tep-dai",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp đính kèm",
+      "loi": "Tên file không được dài quá",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Đặt lại tên tệp ngắn hơn rồi tải lên.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-excel-hong",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Tải tệp Excel",
+      "loi": "File contains corrupted data",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tệp Excel không đúng cấu trúc của biểu mẫu.",
+      "cach_sua": "Tải biểu mẫu mới nhất từ hệ thống, chỉ dán nội dung vào rồi tải lên lại.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-chung-thu-het-han",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Ký số",
+      "loi": "Ngày chứng thư đã hết hạn",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Chọn chứng thư khác còn hạn. Nếu thật sự hết hạn, gia hạn với nhà cung cấp rồi đăng ký lại với Hải quan.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "vnsw-chua-san-sang",
+      "trang": "Cổng thông tin một cửa quốc gia",
+      "ten_mien": [
+        "vnsw.gov.vn"
+      ],
+      "buoc": "Gửi hồ sơ",
+      "loi": "Hệ thống chưa sẵn sàng thực thi yêu cầu",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Hệ thống đang bảo trì hoặc gặp sự cố.",
+      "cach_sua": "Xem mục Thông báo của cổng rồi thử lại sau.",
+      "nguon": "https://viettel-ca.com/loi-cong-mot-cua-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-sai-tai-khoan",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Xác thực VNeID",
+      "loi": "Tài khoản hoặc mật khẩu không đúng. Vui lòng kiểm tra lại",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sai số định danh hoặc mật khẩu VNeID.",
+      "cach_sua": "Nhập lại, hoặc quét mã QR bằng ứng dụng VNeID.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-can-tk-ca-nhan",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Xác thực VNeID",
+      "loi": "Người dùng cần đăng nhập tài khoản định danh cá nhân để xác thực",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tài khoản đấu thầu là cá nhân nhưng đang xác thực bằng tài khoản tổ chức.",
+      "cach_sua": "Xác thực lại bằng tài khoản VNeID cá nhân.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-can-tk-to-chuc",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Xác thực VNeID",
+      "loi": "Người dùng cần đăng nhập tài khoản định danh tổ chức để xác thực",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tài khoản đấu thầu là tổ chức nhưng đang xác thực bằng tài khoản cá nhân.",
+      "cach_sua": "Xác thực lại, chọn loại tài khoản Tổ chức và chọn đúng tổ chức.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-ma-xac-thuc",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Mã xác thực không hợp lệ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Thường do giờ hoặc múi giờ của máy bị lệch, hoặc ứng dụng tạo mã có nhiều mục trùng nhau.",
+      "cach_sua": "Bật đặt giờ tự động, chọn múi giờ UTC+07:00 và tải lại trang. Nếu ứng dụng có nhiều mục trùng, thử mã của từng mục. Đừng xóa mục duy nhất còn dùng được.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-bi-vo-hieu",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Tài khoản bị vô hiệu hóa",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Nhập sai mật khẩu nhiều lần.",
+      "cach_sua": "Đợi 3 đến 5 phút rồi đăng nhập lại, hoặc dùng Quên mật khẩu.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-het-hieu-luc",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Tài khoản hết hiệu lực",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tài khoản nghiệp vụ đã quá ngày được phân công.",
+      "cach_sua": "Nhờ người giữ tài khoản chính sửa ngày hết hiệu lực trong Quản lý tài khoản nghiệp vụ.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-cts-khong-hop-le",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng ký chứng thư số",
+      "loi": "Chứng thư số không hợp lệ",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Mã số thuế trên chứng thư thiếu hoặc sai.",
+      "cach_sua": "Liên hệ nhà cung cấp chữ ký số để cập nhật mã số thuế.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-ket-noi-cts",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Ký số",
+      "loi": "Yêu cầu kiểm tra kết nối chứng thư số",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Hệ thống không đọc được USB qua phần mềm Agent.",
+      "cach_sua": "Rút USB cắm lại, kiểm tra driver, cập nhật rồi chạy lại Agent bằng quyền quản trị.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-cts-khong-dat",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng ký chứng thư số",
+      "loi": "Chứng thư số không đạt tiêu chuẩn kỹ thuật",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chứng thư hoặc USB đời cũ, còn dùng chuẩn SHA-1.",
+      "cach_sua": "Cập nhật driver và Agent rồi đăng ký lại. Vẫn lỗi thì liên hệ nhà cung cấp để đổi USB.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-cts-tk-khac",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Đăng ký chứng thư số",
+      "loi": "Thông tin chứng thư số đã được thực hiện trong một tài khoản khác",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chứng thư đã đăng ký cho tài khoản khác.",
+      "cach_sua": "Không đăng ký lại. Gán chứng thư đó cho tài khoản nghiệp vụ cần dùng.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "nghi_cu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-cts-thu-hoi",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Ký số",
+      "loi": "Không thực hiện ký số được do chứng thư số bị thu hồi hoặc tạm ngưng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Chứng thư không còn hiệu lực.",
+      "cach_sua": "Kiểm tra thời hạn chứng thư rồi liên hệ nhà cung cấp để gia hạn.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "nghi_cu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-gui-ma-khong-duoc",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Lưu chứng thư số",
+      "loi": "Gửi mã xác thực không thành công",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Kiểm tra mạng, thử lại sau ít phút và cập nhật Agent.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "nghi_cu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-tep-sai-cau-truc",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Tải tệp mẫu",
+      "loi": "Tệp tin không đúng định dạng hoặc cấu trúc",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Tệp mẫu bị thêm, xóa cột hoặc nhập sai kiểu dữ liệu.",
+      "cach_sua": "Tải lại tệp mẫu, chỉ dán giá trị vào, không thêm hay xóa cột.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-bao-dam-du-thau",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Nộp hồ sơ dự thầu",
+      "loi": "Giá trị bảo đảm dự thầu không đáp ứng",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Số tiền bảo đảm nhập khác yêu cầu.",
+      "cach_sua": "Chọn Không để quay lại, nhập lại số tiền theo hồ sơ mời thầu.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "dauthau-giai-ma",
+      "trang": "Hệ thống mạng đấu thầu quốc gia",
+      "ten_mien": [
+        "muasamcong.mpi.gov.vn"
+      ],
+      "buoc": "Mở thầu",
+      "loi": "Giải mã không thành công. Chứng thư số dùng để mở thầu khác với chứng thư số khi đăng tải TBMT",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Đang mở thầu bằng USB khác với USB đã dùng khi đăng thông báo mời thầu.",
+      "cach_sua": "Dùng đúng USB đã đăng thông báo. Nếu USB bị mất hoặc hỏng, gửi yêu cầu hỗ trợ mở thầu.",
+      "nguon": "https://viettel-ca.com/loi-mang-dau-thau-quoc-gia/",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "bhxh-ung-dung-nen",
+      "trang": "Dịch vụ công BHXH",
+      "ten_mien": [
+        "dichvucong.baohiemxahoi.gov.vn"
+      ],
+      "buoc": "Ký số hồ sơ",
+      "loi": "Không tìm thấy ứng dụng nền Vietnam Social Security Declaration",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ứng dụng ký của BHXH chưa chạy hoặc là bản cũ.",
+      "cach_sua": "Thoát ứng dụng cũ, gỡ trong Control Panel, tải bản mới nhất từ chính cổng BHXH, cài lại rồi ký.",
+      "nguon": "https://www.vinvoice-viettel.vn/2026/07/huong-dan-fix-loi-dichvucong.baohiemxahoi-moi-nhat-2026.html",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thpt-sai-dang-nhap",
+      "trang": "Hệ thống thi tốt nghiệp THPT",
+      "ten_mien": [
+        "thisinh.thitotnghiepthpt.edu.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Bạn nhập sai số CMND hoặc Mã đăng nhập",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Kiểm tra số CCCD và mã đăng nhập trong email đã khai trên hồ sơ. Vẫn sai thì báo ngay điểm tiếp nhận hồ sơ để được cấp lại.",
+      "nguon": "https://aigiaoduc.thuvienphapluat.vn/thisinh-thitotnghiepthpt-edu-vn-2026-dang-nhap-khong-duoc-thi-xu-ly-nhu-the-nao-2596tt.html",
+      "loai_nguon": "bao_chi_blog",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "thpt-sai-ma-xac-nhan",
+      "trang": "Hệ thống thi tốt nghiệp THPT",
+      "ten_mien": [
+        "thisinh.thitotnghiepthpt.edu.vn"
+      ],
+      "buoc": "Đăng nhập",
+      "loi": "Sai mã xác nhận",
+      "nguyen_van": false,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Mã phân biệt chữ hoa và chữ thường.",
+      "cach_sua": "Nhập đúng từng ký tự, đúng hoa thường. Tắt bộ gõ tiếng Việt trước khi nhập.",
+      "nguon": "https://aigiaoduc.thuvienphapluat.vn/thisinh-thitotnghiepthpt-edu-vn-2026-dang-nhap-khong-duoc-thi-xu-ly-nhu-the-nao-2596tt.html",
+      "loai_nguon": "bao_chi_blog",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "google-sdt-khong-dung-duoc",
+      "trang": "Tài khoản Google",
+      "ten_mien": [
+        "accounts.google.com"
+      ],
+      "buoc": "Xác minh số điện thoại",
+      "loi": "This phone number cannot be used for verification",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Google giới hạn số tài khoản tạo từ một số điện thoại.",
+      "cach_sua": "Dùng số khác, ví dụ số của người thân sau khi được họ đồng ý.",
+      "nguon": "https://support.google.com/accounts/answer/114129?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "google-sdt-qua-nhieu-lan",
+      "trang": "Tài khoản Google",
+      "ten_mien": [
+        "accounts.google.com"
+      ],
+      "buoc": "Xác minh số điện thoại",
+      "loi": "This phone number has been used too many times for verification",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Số này đã xác minh quá nhiều lần.",
+      "cach_sua": "Dùng số khác. Xóa các tài khoản cũ không giúp đặt lại giới hạn này.",
+      "nguon": "https://support.google.com/accounts/answer/114129?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "drive-qua-nhieu-luot",
+      "trang": "Google Drive",
+      "ten_mien": [
+        "drive.google.com",
+        "docs.google.com"
+      ],
+      "buoc": "Mở hoặc tải file",
+      "loi": "Too many users have viewed or downloaded this file recently",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File có quá nhiều lượt xem hoặc tải trong thời gian ngắn.",
+      "cach_sua": "Chờ khoảng 24 giờ rồi thử lại, hoặc nhờ chủ file chia sẻ trực tiếp cho bạn.",
+      "nguon": "https://support.google.com/drive/answer/2423534?hl=en&co=GENIE.Platform%3DDesktop",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "drive-can-quyen",
+      "trang": "Google Drive",
+      "ten_mien": [
+        "drive.google.com",
+        "docs.google.com"
+      ],
+      "buoc": "Mở file được chia sẻ",
+      "loi": "You need access",
+      "nguyen_van": true,
+      "kieu_khop": "nguyen_dong",
+      "nguyen_nhan": "File chưa chia sẻ cho tài khoản bạn đang đăng nhập.",
+      "cach_sua": "Nếu có nhiều tài khoản Google, chuyển sang tài khoản được chia sẻ. Nếu không, bấm yêu cầu quyền truy cập và chờ chủ file đồng ý.",
+      "nguon": "https://onesol.io/blog/google-drive-link-you-need-access",
+      "loai_nguon": "bao_chi_blog",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-processing-abandoned",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Processing abandoned",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File bị cắt ngang hoặc hỏng, hoặc mạng tải lên quá chậm.",
+      "cach_sua": "Mở video trên máy xem có chạy hết không, xuất lại đúng định dạng YouTube hỗ trợ rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-server-rejected",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "The server has rejected the file",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sai định dạng file.",
+      "cach_sua": "Đổi sang định dạng YouTube hỗ trợ, ví dụ MP4, rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-qua-nho",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "Rejected (file too small)",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "File nhỏ hơn 2 KB, thường do xuất video bị lỗi.",
+      "cach_sua": "Kiểm tra đã chọn đúng file chưa, xuất lại video rồi tải lên.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-loi-mang",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "A network error has occurred",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": null,
+      "cach_sua": "Cập nhật trình duyệt lên bản mới nhất rồi thử lại.",
+      "nguon": "https://www.lilachbullock.com/youtube-upload-stuck/",
+      "loai_nguon": "bao_chi_blog",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "youtube-su-co-bat-ngo",
+      "trang": "YouTube Studio",
+      "ten_mien": [
+        "studio.youtube.com",
+        "www.youtube.com"
+      ],
+      "buoc": "Tải video lên",
+      "loi": "We have encountered unexpected problems",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Sự cố tạm thời.",
+      "cach_sua": "Chờ vài phút rồi tải lên lại.",
+      "nguon": "https://support.google.com/youtube/answer/10383400?hl=en",
+      "loai_nguon": "chinh_thuc",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ds160-loi-xu-ly-anh",
+      "trang": "Đơn xin visa Mỹ DS-160",
+      "ten_mien": [
+        "ceac.state.gov"
+      ],
+      "buoc": "Tải ảnh chân dung",
+      "loi": "An error occurred while processing your photo",
+      "nguyen_van": true,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh sai quy cách, hoặc hệ thống đang gặp sự cố.",
+      "cach_sua": "Cắt ảnh thành hình vuông, chỉnh về 600 x 600 pixel, lưu JPEG dưới 240 KB. Ảnh đã đúng mà vẫn lỗi thì chờ một lúc rồi thử lại.",
+      "nguon": "https://compliantpassportphoto.com/guides/ds-160-an-error-occurred-while-processing-your-photo",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    },
+    {
+      "id": "ds160-anh-khong-dat",
+      "trang": "Đơn xin visa Mỹ DS-160",
+      "ten_mien": [
+        "ceac.state.gov"
+      ],
+      "buoc": "Tải ảnh chân dung",
+      "loi": "Photo does not meet the requirements",
+      "nguyen_van": false,
+      "kieu_khop": "chua",
+      "nguyen_nhan": "Ảnh sai kích thước, quá nặng, hoặc khuôn mặt quá to hay quá nhỏ.",
+      "cach_sua": "Làm theo thứ tự: cắt vuông, chỉnh về 600 x 600 pixel, rồi mới nén xuống dưới 240 KB. Nền trắng, không đeo kính.",
+      "nguon": "https://compliantpassportphoto.com/guides/ds-160-photo-does-not-meet-requirements",
+      "loai_nguon": "doanh_nghiep",
+      "ngay_nguon": null,
+      "trang_thai": "chua_thu",
+      "ngay_thu": null
+    }
+  ]
+}
