@@ -4,7 +4,9 @@ Trang web báo lỗi mà không nói phải sửa gì? Bấm Gỡ Kẹt để xe
 
 Phía sau là một **kho mở** ghi lại: trang nào, báo câu gì, và sửa thế nào.
 
-> **Bản 1.0.** Cài thủ công theo hướng dẫn bên dưới. Chưa có trên Chrome Web Store.
+**[Cài từ Chrome Web Store](https://chromewebstore.google.com/detail/ibmagmnehnlfpjkjjlmbhplcigglfaoo)** (miễn phí, Chrome 120 trở lên trên máy tính)
+
+![Gỡ Kẹt hiện cách sửa ngay trên trang đang báo lỗi](store/anh-1.png)
 
 ## Ví dụ
 
@@ -23,7 +25,9 @@ Dự án này không thuộc và không đại diện cho cơ quan hay công ty 
 
 ## Cài đặt
 
-Cần Chrome 120 trở lên trên máy tính và Node.js 22 trở lên. Không phải cài thêm thư viện.
+Cách nhanh nhất là [cài từ Chrome Web Store](https://chromewebstore.google.com/detail/ibmagmnehnlfpjkjjlmbhplcigglfaoo).
+
+Muốn chạy từ mã nguồn thì cần thêm Node.js 22 trở lên, không phải cài thư viện nào:
 
 1. Tải repo về, mở terminal trong thư mục đó và chạy `npm run build`.
 2. Mở `chrome://extensions`, bật **Developer mode**.
@@ -53,7 +57,7 @@ Lỗi mà bạn tự gặp quý hơn lỗi chép từ nơi khác. Kho không nh�
 - [x] Chỉ ra ô form đang sai
 - [x] Chia sẻ cách sửa qua GitHub
 - [x] Phát hành 1.0
-- [ ] Đăng Chrome Web Store
+- [x] Đăng Chrome Web Store
 - [ ] Thử lại thêm các mục trong kho trên trang thật
 
 Chi tiết: [bản thiết kế](docs/thiet-ke-1.0.md).
